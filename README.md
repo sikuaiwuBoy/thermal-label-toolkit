@@ -6,8 +6,12 @@ Want a visual browser UI instead of CLI? Use the free, 100% browser-local tools 
 
 - **Zero-Upload ZPL Viewer & ZPL → 4×6 PDF:** [packcrop.com/zpl-viewer](https://packcrop.com/zpl-viewer/)
 - **Bulk Barcode & FNSKU CSV Generator (Thermal + Avery 5160):** [packcrop.com/barcode-generator](https://packcrop.com/barcode-generator/)
-- **4×6 Thermal Shipping Label Cropper (37 Presets):** [packcrop.com/crop](https://packcrop.com/crop/)
+- **4×6 Thermal Shipping Label Cropper (47 Presets — Amazon FBA, eBay, Etsy, Flipkart, Meesho, Temu, Shopee):** [packcrop.com/crop](https://packcrop.com/crop/)
 - **3D Box Dieline Generator (1:1 SVG, PDF & AutoCAD DXF):** [packcrop.com/box-dieline](https://packcrop.com/box-dieline/)
+
+## Engineering Write-Ups
+
+- [Why `setCropBox` Breaks 4×6 Thermal Shipping Labels (and How We Built a Zero-Upload SKU Batch Sorter in TypeScript)](https://dev.to/sikuaiwuboy/why-setcropbox-breaks-4x6-thermal-shipping-labels-and-how-we-built-a-zero-upload-sku-batch-sorter-4ne6)
 
 ---
 
