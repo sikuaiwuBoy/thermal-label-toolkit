@@ -12,6 +12,7 @@ Want a visual browser UI instead of CLI? Use the free, 100% browser-local tools 
 ## Engineering Write-Ups
 
 - [Why `setCropBox` Breaks 4×6 Thermal Shipping Labels (and How We Built a Zero-Upload SKU Batch Sorter in TypeScript)](https://dev.to/sikuaiwuboy/why-setcropbox-breaks-4x6-thermal-shipping-labels-and-how-we-built-a-zero-upload-sku-batch-sorter-4ne6)
+- [Decoding ZPL II `^GFA` Bitmaps and Exporting AutoCAD R12 DXF Packaging Dielines — 100% in the Browser](https://packcrop.hashnode.dev/decoding-zpl-ii-gfa-bitmaps-and-exporting-autocad-r12-dxf-packaging-dielines-100-in-the-browser)
 
 ---
 
