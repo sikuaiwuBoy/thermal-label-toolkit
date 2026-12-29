@@ -8,6 +8,9 @@ Want a visual browser UI instead of CLI? Use the free, 100% browser-local tools 
 - **Bulk Barcode & FNSKU CSV Generator (Thermal + Avery 5160):** [packcrop.com/barcode-generator](https://packcrop.com/barcode-generator/)
 - **4×6 Thermal Shipping Label Cropper (47 Presets — Amazon FBA, eBay, Etsy, Flipkart, Meesho, Temu, Shopee):** [packcrop.com/crop](https://packcrop.com/crop/)
 - **3D Box Dieline Generator (1:1 SVG, PDF & AutoCAD DXF):** [packcrop.com/box-dieline](https://packcrop.com/box-dieline/)
+- **中文跨境卖家专版（Temu / SHEIN / 亚马逊 FBA / 虾皮 断网离线工具）：** [packcrop.com/zh](https://packcrop.com/zh/)
+
+> **Need custom Zebra ZPL II templates, offline ZPL-to-PDF scripts, or warehouse SKU label automation?** Book hands-on engineering via Fiverr escrow (starting at `$15`): **[Fiverr — Zebra ZPL & 4×6 Shipping Automation](https://www.fiverr.com/s/50Aw3Y7)**.
 
 ## Engineering Write-Ups
 
